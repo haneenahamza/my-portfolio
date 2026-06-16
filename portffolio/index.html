@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Professional portfolio of Haneena Hamza, a skilled Data Analyst specializing in Python, SQL, Power BI, and Machine Learning.">
+  <title>Haneena Hamza | Data Analyst Portfolio</title>
+
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+  <!-- ==========================================
+       Header / Navigation Bar
+       ========================================== -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        HANEENA
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav-menu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ==========================================
+       Hero Section
+       ========================================== -->
+  <section id="home" class="hero section">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-greeting">Welcome to my Portfolio</span>
+        <h1 class="hero-title">Haneena Hamza</h1>
+        <div class="hero-subtitle">
+          I'm a <span class="typed-text"></span><span class="cursor">&nbsp;</span>
+        </div>
+        <p class="hero-desc">
+          Passionate Data Analyst with professional training and hands-on internship experience. I turn raw data into
+          clean, structured insights using Python, SQL, and Power BI to empower smart business decisions.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#contact" class="btn btn-primary">
+            <span>Get In Touch</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="assets/resume.pdf" target="_blank" class="btn btn-secondary">
+            <span>View Resume</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+              <polyline points="10 9 9 9 8 9"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero-socials">
+          <span>Connect:</span>
+          <!-- LinkedIn -->
+          <a href="https://www.linkedin.com/in/haneena-hamza-10509737a/" target="_blank" class="btn-icon"
+            aria-label="LinkedIn Profile">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <!-- GitHub -->
+          <a href="https://github.com/haneenahamza" target="_blank" class="btn-icon" aria-label="GitHub Profile">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:haneenahamza786@gmail.com" class="btn-icon" aria-label="Send Email">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-avatar-wrapper">
+        <div class="hero-avatar-glow"></div>
+        <div class="hero-avatar-container">
+          <img src="assets/profile.jpg" alt="Haneena Hamza Profile Picture" class="hero-avatar">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       About Section
+       ========================================== -->
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">A brief overview of my analytics journey and background.</p>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="about-para">
+            I am a dedicated Data Analyst with an academic background in Computer Science (B.Sc.) and professional
+            internship experience at Bridgeon Solutions. I specialize in parsing complex datasets to reveal actionable
+            insights.
+          </p>
+          <p class="about-para">
+            Through my academic and professional work, I have delivered deep-dive insights across 15,000+ data records
+            across four end-to-end projects. My skills lie in performing Exploratory Data Analysis (EDA), designing
+            high-impact interactive dashboards, and writing performant database queries.
+          </p>
+          <div style="margin-top: 15px;">
+            <a href="assets/resume.pdf" target="_blank" class="btn btn-primary">
+              <span>View Full Resume</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="about-image-wrapper">
+          <div class="about-image-glow"></div>
+          <div class="about-image-container">
+            <img src="assets/about_profile.jpg" alt="Haneena Hamza presenting at Bridgeon Solutions"
+              class="about-image">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Skills Section
+       ========================================== -->
+  <section id="skills" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">My Technical Skills</h2>
+        <p class="section-subtitle">My core stack and analytical competencies.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Programming & Data Structures -->
+        <div class="glass-card skills-category">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            Programming & SQL
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL (Joins, Group By, Aggregations)</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="90"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python (Pandas & NumPy)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Python (Matplotlib & Seaborn)</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- BI & Visualizations -->
+        <div class="glass-card skills-category">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M21.21 15.89A10 10 0 1 1 8 2.83"></path>
+              <path d="M22 12A10 10 0 0 0 12 2v10z"></path>
+            </svg>
+            BI & Visualizations
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Power BI (DAX, Dashboards)</span>
+                <span class="skill-percentage">88%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="88"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Tableau</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="75"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">MS Excel (Pivot tables, Charts)</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cloud & ML -->
+        <div class="glass-card skills-category">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a6 6 0 0 0 6-6c0-3.1-2.07-5.74-5-6.57z"></path>
+            </svg>
+            Cloud, ML & Others
+          </h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Machine Learning (Classification Models)</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="80"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Microsoft Azure (Data Factory, Blob)</span>
+                <span class="skill-percentage">70%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="70"></div>
+              </div>
+            </div>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Web Scraping & Data Storytelling</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-width="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Additional competencies -->
+      <div style="margin-top: 40px; text-align: center;">
+        <p style="color: var(--text-secondary); margin-bottom: 20px; font-weight: 500;">Additional Methodologies &
+          Technologies:</p>
+        <div class="skills-tags-wrap" style="justify-content: center;">
+          <span class="skill-tag">Exploratory Data Analysis (EDA)</span>
+          <span class="skill-tag">Data Cleaning</span>
+          <span class="skill-tag">Correlation Analysis</span>
+          <span class="skill-tag">Statistical Analysis</span>
+          <span class="skill-tag">Feature Engineering</span>
+          <span class="skill-tag">Logistic Regression</span>
+          <span class="skill-tag">Precision/Recall Evaluation</span>
+          <span class="skill-tag">Azure SQL Database</span>
+          <span class="skill-tag">Team Collaboration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Projects Section
+       ========================================== -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">A collection of data analytics and predictive modeling projects.</p>
+      </div>
+
+      <!-- Filter Buttons -->
+      <div class="projects-filter">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="powerbi">Power BI</button>
+        <button class="filter-btn" data-filter="sql">SQL / Database</button>
+        <button class="filter-btn" data-filter="python">Python / ML</button>
+      </div>
+
+      <!-- Projects Grid -->
+      <div class="projects-grid">
+
+        <!-- Project 1: Sales & Customer Behavior -->
+        <div class="project-card-wrapper" data-category="powerbi">
+          <div class="glass-card project-card">
+            <div class="project-meta">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M3 3v18h18"></path>
+                  <path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"></path>
+                </svg>
+              </div>
+              <span class="badge">Power BI</span>
+            </div>
+            <div>
+              <h3 class="project-title">Sales & Customer Behavior Analysis</h3>
+              <p class="project-desc" style="margin-top: 10px;">
+                Built dynamic dashboards in Power BI analyzing over 5,000+ customer records to reveal sales trends,
+                seasonal fluctuations, and client demographical behaviors.
+              </p>
+            </div>
+            <ul class="project-details">
+              <li>Tracked and modeled sales trends dynamically across segments</li>
+              <li>Developed custom DAX expressions for real-time KPI card monitoring</li>
+              <li>Identified high-value customer segments to guide marketing spend</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Power BI</span>
+              <span class="project-tag">DAX</span>
+              <span class="project-tag">Data Modeling</span>
+              <span class="project-tag">Excel</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2: BMW Sales Analysis -->
+        <div class="project-card-wrapper" data-category="sql">
+          <div class="glass-card project-card">
+            <div class="project-meta">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                  <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+                </svg>
+              </div>
+              <span class="badge">SQL</span>
+            </div>
+            <div>
+              <h3 class="project-title">BMW Sales Database Analysis</h3>
+              <p class="project-desc" style="margin-top: 10px;">
+                Developed and optimized complex SQL scripts to filter, sort, and join multiple databases containing
+                regional sales datasets for BMW vehicles.
+              </p>
+            </div>
+            <ul class="project-details">
+              <li>Engineered nested queries with complex Joins, Group By, and Aggregates</li>
+              <li>Reduced data retrieval query latency by 25% via indexes</li>
+              <li>Identified regional sales patterns to optimize dealership stock</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">SQL</span>
+              <span class="project-tag">Query Optimization</span>
+              <span class="project-tag">Relational Database</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3: Telecom Customer Churn -->
+        <div class="project-card-wrapper" data-category="python">
+          <div class="glass-card project-card">
+            <div class="project-meta">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </div>
+              <span class="badge">Machine Learning</span>
+            </div>
+            <div>
+              <h3 class="project-title">Telecom Customer Churn Prediction</h3>
+              <p class="project-desc" style="margin-top: 10px;">
+                Trained a binary machine learning classification model to identify at-risk customers, allowing the
+                retention team to focus efforts proactively.
+              </p>
+            </div>
+            <ul class="project-details">
+              <li>Engineered model scaling and feature mapping on categorical metrics</li>
+              <li>Achieved an overall predictive validation accuracy of 80%+</li>
+              <li>Evaluated using precision-recall curves to optimize F1-score margins</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Machine Learning</span>
+              <span class="project-tag">Logistic Regression</span>
+              <span class="project-tag">Scikit-Learn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4: Netflix Data Analysis -->
+        <div class="project-card-wrapper" data-category="python">
+          <div class="glass-card project-card">
+            <div class="project-meta">
+              <div class="project-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <span class="badge">Exploratory Data Analysis</span>
+            </div>
+            <div>
+              <h3 class="project-title">Netflix Content Trends EDA</h3>
+              <p class="project-desc" style="margin-top: 10px;">
+                Conducted deep-dive exploratory data analysis (EDA) on Netflix's complete library catalog comprising
+                over 7,000+ title listings.
+              </p>
+            </div>
+            <ul class="project-details">
+              <li>Processed raw text files using Python Pandas and NumPy libraries</li>
+              <li>Built data visualizations mapping releases over years with Seaborn</li>
+              <li>Identified genre distribution strategies of Netflix globally</li>
+            </ul>
+            <div class="project-tags">
+              <span class="project-tag">Python</span>
+              <span class="project-tag">Pandas</span>
+              <span class="project-tag">NumPy</span>
+              <span class="project-tag">Matplotlib & Seaborn</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Experience & Education Section
+       ========================================== -->
+  <section id="experience" class="section" style="background-color: var(--bg-secondary);">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Experience & Education</h2>
+        <p class="section-subtitle">My professional training timeline and academic history.</p>
+      </div>
+
+      <div class="timeline-grid">
+        <!-- Work Experience Timeline -->
+        <div class="timeline-column">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+            </svg>
+            Professional Experience
+          </h3>
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">July 2025 - Present</div>
+              <h4 class="timeline-title">Data Analyst Intern</h4>
+              <div class="timeline-subtitle">Bridgeon Solutions, Kerala, India</div>
+              <p class="timeline-desc">
+                Serving as a student trainee executing database scripting and analytical dashboard development.
+              </p>
+              <ul class="timeline-bullets">
+                <li>Cleaned and processed datasets of 3,000+ records, improving overall data quality.</li>
+                <li>Built interactive dashboards in Excel and Power BI, reducing client reporting times by 20%.</li>
+                <li>Assisted in writing optimized SQL scripts to support data-driven choices.</li>
+                <li>Collaborated with cross-functional team members on business metrics reporting.</li>
+              </ul>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Education Timeline -->
+        <div class="timeline-column">
+          <h3>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+              <path d="M6 12v5c0 2 2 3 6 3s6-1 6-3v-5"></path>
+            </svg>
+            Education
+          </h3>
+          <div class="timeline">
+
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-date">2022 - 2025</div>
+              <h4 class="timeline-title">B.Sc. Computer Science</h4>
+              <div class="timeline-subtitle">University of Calicut, Kerala, India</div>
+              <p class="timeline-desc">
+                Acquired foundational training in programming paradigms, database architectures, computational math,
+                algorithms, and software development methodologies.
+              </p>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Contact Section
+       ========================================== -->
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">Interested in collaborating or discussing a dataset? Send a message!</p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Contact Details</h3>
+          <p style="color: var(--text-secondary); max-width: 400px;">
+            Feel free to reach out directly through email, connect with me on LinkedIn, or review my repositories on
+            GitHub.
+          </p>
+
+          <div class="contact-card">
+            <!-- Email -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                  <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Email Me</span>
+                <span class="contact-value">
+                  <a href="mailto:haneenahamza786@gmail.com">haneenahamza786@gmail.com</a>
+                </span>
+              </div>
+            </div>
+
+            <!-- Phone -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+                  </path>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Call Me</span>
+                <span class="contact-value">+91 73564 20959</span>
+              </div>
+            </div>
+
+            <!-- Location -->
+            <div class="contact-item">
+              <div class="contact-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="contact-details">
+                <span class="contact-label">Location</span>
+                <span class="contact-value">Kerala, India</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form Box -->
+        <div class="glass-card">
+          <form class="contact-form" id="contactForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name" class="contact-label">Your Name</label>
+                <input type="text" id="name" class="form-input" placeholder="Haneena Hamza" required>
+              </div>
+              <div class="form-group">
+                <label for="email" class="contact-label">Your Email</label>
+                <input type="email" id="email" class="form-input" placeholder="example@mail.com" required>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="subject" class="contact-label">Subject</label>
+              <input type="text" id="subject" class="form-input" placeholder="Project collaboration opportunities"
+                required>
+            </div>
+            <div class="form-group">
+              <label for="message" class="contact-label">Message</label>
+              <textarea id="message" class="form-input" placeholder="Type your message details here..."
+                required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn">
+              <span>Send Message</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+                stroke-linecap="round" stroke-linejoin="round">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+            <div id="formStatus" class="form-status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       Footer Section
+       ========================================== -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="logo">HANEENA</div>
+
+      <ul class="footer-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <p class="footer-text">&copy; 2026 Haneena Hamza. All rights reserved. Designed with custom CSS.</p>
+    </div>
+  </footer>
+
+
+
+  <!-- JavaScript Interactions -->
+  <script src="index.js"></script>
+</body>
+
+</html>
